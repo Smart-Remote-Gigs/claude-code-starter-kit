@@ -13,6 +13,16 @@ claude --version
 
 *(Alternative npm installation with Node.js 18+: `npm install -g @anthropic-ai/claude-code`)*
 
+### Windows Install Commands & Errors
+
+PowerShell and CMD need different install commands. [TROUBLESHOOTING.md](TROUBLESHOOTING.md) has both, plus the fix for:
+
+- `The token '&&' is not a valid statement separator`
+- `'irm' is not recognized`
+- `'claude' is not recognized`
+- npm 12 finishes, but `claude` can't run
+- `CRYPT_E_NO_REVOCATION_CHECK`
+
 ## 2. Minimal CLAUDE.md Template
 
 Run `/init` inside your repository root, then trim `CLAUDE.md` down to deterministic project facts:
